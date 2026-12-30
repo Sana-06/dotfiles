@@ -10,6 +10,3 @@
 </p>
 
 **CachyOS desktop with Hyprland, Noctalia and dynamic wallpaper-based theming.**
-
-My personal CachyOS desktop with Hyprland, Noctalia
-and dynamic wallpaper-based theming.
