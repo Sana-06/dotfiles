@@ -1,0 +1,19 @@
+-- Hyprland default apps
+
+TERMINAL     = "kitty"
+FILE_MANAGER = "luciole"
+BROWSER      = "brave"
+STEAM        = "steam"
+DISCORD	     = "discord"
+SPOTIFAST    = "spotifast"
+EDITOR       = "gnome-text-editor --new-window"
+CALCULATOR   = "gnome-calculator"
+
+-- Monitors
+MONITOR1 = ""
+MONITOR2 = ""
+MONITOR3 = ""
+PRIMARY_MONITOR = MONITOR1
+
+-- Workspaces
+NUM_WPM = 9 -- Number of workspaces per monitor (Max 10)

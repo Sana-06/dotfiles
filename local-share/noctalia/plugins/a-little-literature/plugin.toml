@@ -1,0 +1,15 @@
+id = "lilith/a-little-literature"
+name = "A Little Literature"
+version = "1.0.0"
+plugin_api = 51
+author = "lilith"
+license = "MIT"
+icon = "book-open"
+dependencies = []
+tags = ["desktop", "literature"]
+
+description = "A little literary inspiration for every hour."
+
+[[desktop_widget]]
+id = "literature"
+entry = "desktop.luau"

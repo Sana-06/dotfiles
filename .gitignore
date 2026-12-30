@@ -1,0 +1,16 @@
+# Temporary files
+*.swp
+*.tmp
+*.bak
+*.pre-workspaces
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+fish_variables
+
+# Generated caches
+icon-theme.cache
+.cache/

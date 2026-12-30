@@ -1,0 +1,29 @@
+{
+    "logo": {
+        "type": "file-raw",
+        "source": "/home/lilith/.config/fastfetch/abacord-small.txt",
+        "padding": {
+            "right": 2
+        }
+    },
+    "display": {
+        "separator": " · ",
+        "color": {
+            "keys": "magenta",
+            "title": "magenta"
+        }
+    },
+    "modules": [
+        "title",
+        "separator",
+        {"type": "os", "key": "✧ OS"},
+        {"type": "wm", "key": "✧ WM"},
+        {"type": "shell", "key": "✧ Shell"},
+        {"type": "cpu", "key": "✧ CPU", "format": "{name:-24}"},
+        {"type": "gpu", "key": "✧ GPU", "format": "{name}"},
+        {"type": "memory", "key": "✧ RAM"},
+        {"type": "battery", "key": "✧ Battery"},
+        "break",
+        {"type": "colors", "symbol": "diamond"}
+    ]
+}

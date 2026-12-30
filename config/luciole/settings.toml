@@ -1,0 +1,11 @@
+schema_version = 1
+
+[browser]
+corner_radius_scale = 1.55
+directories_first = true
+group_by = "none"
+hidden_last = false
+list_icon_size = 40
+show_preview = false
+sort_by = "created"
+sort_descending = true
